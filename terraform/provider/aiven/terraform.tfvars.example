@@ -1,0 +1,5 @@
+# Copy to terraform.tfvars (gitignored) and adjust.
+aiven_project = "test-terraform"
+
+# Free tier: leave cloud_name empty; Aiven manages the cloud.
+# cloud_name = "google-europe-west1"
